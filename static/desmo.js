@@ -20,6 +20,16 @@ const cases = {
     alt: "Reference image of a crowned woman",
     ext: "jpg",
   },
+  drill: {
+    prompt: "A hand holds a blue cordless drill against a wooden board and drills into its surface. The drill is then pulled back, leaving a small hole in the wood.",
+    alt: "Blue cordless drill reference image",
+    ext: "jpg",
+  },
+  cafe: {
+    prompt: "A man sits at a rustic wooden table in a warmly lit café, sipping his coffee and casually scrolling through his phone.",
+    alt: "Reference image of a man in a café",
+    ext: "jpg",
+  },
 };
 
 function markSelection(buttons, selected) {
