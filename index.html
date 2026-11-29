@@ -7,6 +7,49 @@
   <meta name="description" content="DeSMo learns reference conditioning from image pairs for subject-driven video generation.">
   <title>DeSMo: Unlocking the Potential of Image Data for Video DiTs via Decoupling Subject-Motion</title>
   <link rel="stylesheet" href="static/desmo.css">
+  <style>
+    .resource-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 0.7rem;
+      margin: 1.35rem 0 1.5rem;
+    }
+    .resource-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-width: 7.4rem;
+      padding: 0.62rem 1.05rem;
+      border: 1px solid rgba(35, 43, 54, 0.18);
+      border-radius: 999px;
+      background: #263445;
+      color: #fff;
+      font-size: 0.94rem;
+      font-weight: 600;
+      line-height: 1.2;
+      opacity: 0.82;
+      cursor: default;
+      user-select: none;
+      box-shadow: 0 2px 7px rgba(25, 35, 48, 0.10);
+    }
+    .resource-link svg {
+      width: 1.05rem;
+      height: 1.05rem;
+      flex: 0 0 auto;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    @media (max-width: 520px) {
+      .resource-links { gap: 0.5rem; margin: 1rem 0 1.2rem; }
+      .resource-link { min-width: 0; padding: 0.58rem 0.85rem; font-size: 0.88rem; }
+    }
+  </style>
   <script src="static/desmo.js" defer></script>
 </head>
 <body>
@@ -26,6 +69,20 @@
       <p class="eyebrow">Subject-to-video generation</p>
       <h1 id="title"><span>DeSMo:</span> Unlocking the Potential of Image Data for Video DiTs via Decoupling Subject-Motion</h1>
       <p class="lede">DeSMo learns reference conditioning from image pairs for subject-driven video generation.</p>
+      <div class="resource-links" aria-label="Project resources">
+        <span class="resource-link" role="link" aria-disabled="true" tabindex="-1">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7l4 4V20a.5.5 0 0 1-.5.5h-10A.5.5 0 0 1 7 20z"/><path d="M14 3.5V8h4M9.5 12h6M9.5 15.5h6"/></svg>
+          Paper
+        </span>
+        <span class="resource-link" role="link" aria-disabled="true" tabindex="-1">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8.5 7-5 5 5 5M15.5 7l5 5-5 5M13.5 4l-3 16"/></svg>
+          Code
+        </span>
+        <span class="resource-link" role="link" aria-disabled="true" tabindex="-1">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 6.5 5l3 2 2.5-2 2.5 2 3-2 2.5 5.5-.8 7.2a2 2 0 0 1-2 1.8H6.8a2 2 0 0 1-2-1.8z"/><path d="M8.5 13.5h.01M15.5 13.5h.01M9 17c1.8 1.1 4.2 1.1 6 0"/></svg>
+          Hugging Face
+        </span>
+      </div>
       <div class="facts" aria-label="Model and evaluation">
         <span><strong>1.4M</strong> reference–target image pairs</span>
         <span><strong>Wan2.1-1.3B</strong> backbone</span>
