@@ -331,7 +331,7 @@
 
     <section class="section wrap" id="distribution" aria-labelledby="distribution-title">
       <h2 id="distribution-title">Why Three Branches?</h2>
-      <p class="intro">We therefore isolate reference computation from motion control and retain a separate prediction from the unmodified backbone.</p>
+      <p class="intro">Separate reference and motion branches decouple reference learning from the controller’s intermediate features. The base generation branch supplies the unmodified backbone’s prediction, preserving the pretrained video prior during fusion.</p>
       <div class="distribution-grid">
         <figure class="distribution-panel">
           <h3>(a) Ref LoRA directly on Motion Controller</h3>
