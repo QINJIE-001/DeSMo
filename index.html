@@ -59,7 +59,6 @@
       <div class="nav-links">
         <a href="#showcase">Showcase</a>
         <a href="#abstract">Abstract</a>
-        <a href="#distribution">Three branches</a>
         <a href="#method">Method</a>
         <a href="#comparison">Results</a>
       </div>
@@ -378,7 +377,7 @@
         </article>
         <article>
           <h3>Stage II · Reference Decoupling</h3>
-          <p>Freeze the motion controller and base generation branches. With <var>M</var> = +1, train an independent reference correction branch on image pairs. Ref LoRA adapts only reference tokens: video tokens attend to both streams, while reference tokens attend within their own stream. A learnable head fuses all three final velocity predictions per token.</p>
+          <p>At <var>M</var> = +1, train an independent reference correction branch on image pairs, keeping the motion controller and base generation frozen. Ref LoRA adapts only reference tokens; a learnable head fuses the three final velocity predictions per token.</p>
         </article>
       </div>
     </section>
