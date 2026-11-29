@@ -59,6 +59,7 @@
       <div class="nav-links">
         <a href="#showcase">Showcase</a>
         <a href="#abstract">Abstract</a>
+        <a href="#distribution">Three branches</a>
         <a href="#method">Method</a>
         <a href="#comparison">Results</a>
       </div>
@@ -67,7 +68,7 @@
   <main id="top">
     <section class="hero wrap" aria-labelledby="title">
       <p class="eyebrow">Subject-to-video generation</p>
-      <h1 id="title"><span>DeSMo:</span> Unlocking the Potential of Image Data for Video DiTs via Decoupling Subject-Motion</h1>
+      <h1 id="title"><span>DeSMo:</span> Decoupling Subject and Motion for Video DiTs</h1>
       <p class="lede">DeSMo learns reference conditioning from image pairs for subject-driven video generation.</p>
       <div class="resource-links" aria-label="Project resources">
         <span class="resource-link" role="link" aria-disabled="true" tabindex="-1">
@@ -84,22 +85,22 @@
         </span>
       </div>
       <div class="facts" aria-label="Model and evaluation">
-        <span><strong>1.4M</strong> reference–target image pairs</span>
+        <span><strong>1.4M</strong> image pairs</span>
         <span><strong>Wan2.1-1.3B</strong> backbone</span>
-        <span>Outperforms evaluated 1.3B baselines on <strong>6 of 7</strong> metrics</span>
       </div>
       <figure class="paper-figure teaser">
         <a href="static/desmo/teaser.webp" target="_blank" rel="noopener">
           <img src="static/desmo/teaser.webp" alt="DeSMo learns reference conditioning from image pairs for subject-driven video generation.">
         </a>
-        <figcaption>By decoupling motion control from reference conditioning, DeSMo learns to preserve the reference subject from 1.4M reference–target image pairs while retaining the motion capabilities of the pretrained Wan2.1-1.3B video model.</figcaption>
+        <figcaption>Image-pair subject learning with pretrained video motion.</figcaption>
       </figure>
     </section>
 
     <section class="section showcase-section wrap" id="showcase" aria-labelledby="showcase-title">
       <h2 id="showcase-title">Video showcase</h2>
-      <p class="intro" id="showcase-description">24 examples with the reference image on the left and DeSMo’s output on the right. Scroll horizontally to browse.</p>
-      <div class="showcase" tabindex="0" role="region" aria-label="Scrollable video showcase" aria-describedby="showcase-description">
+      <p class="intro" id="showcase-description">Reference → DeSMo · Hover to pause and drag; swipe to browse.</p>
+      <div class="showcase-shell">
+      <div class="showcase" id="showcase-gallery" tabindex="0" role="region" aria-label="Automatically scrolling video showcase" aria-describedby="showcase-description">
         <figure>
           <div class="sample">
             <div class="sample-reference">
@@ -317,13 +318,48 @@
           <figcaption>A puppy turns its head toward the flowers, leans in to sniff a flower.</figcaption>
         </figure>
       </div>
+        <input class="showcase-scrollbar" type="range" min="0" max="1" step="1" value="0" aria-label="Scroll video showcase" aria-controls="showcase-gallery">
+      </div>
     </section>
 
     <section class="section band" id="abstract" aria-labelledby="abstract-title">
       <div class="wrap prose">
         <h2 id="abstract-title">Abstract</h2>
         <p>Subject-to-video (S2V) generation requires preserving a reference subject’s identity while synthesizing text-guided actions in new contexts. Existing training pipelines commonly learn reference conditioning from image–video pairs, tying the scale and diversity of subject supervision to the availability of suitable target videos. We observe that image pairs depicting the same subject across poses, viewpoints, or scenes already reveal which appearance cues should persist through visual changes, while pretrained video models provide a prior for temporal dynamics. Motivated by this complementarity, we introduce Decoupling of Subject and Motion (DeSMo), a novel S2V framework that learns reference conditioning from large-scale image pairs while preserving pretrained motion generation capabilities.</p>
-        <p>DeSMo first trains a motion controller on static clips and ordinary dynamic videos to establish static and dynamic generation modes. It then freezes the controller and pretrained backbone and learns reference conditioning from image pairs under static supervision. An independent reference correction branch decouples reference computation from the controller’s intermediate representations, while a learnable aggregation head fuses their velocity predictions with that of the unmodified backbone. This design enables dedicated subject adaptation without paired target videos and supports dynamic video synthesis by switching the controller to its dynamic mode at inference. Built on Wan2.1-1.3B and trained with 1.4M image pairs for reference adaptation, DeSMo outperforms the evaluated 1.3B baselines on six of seven metrics on the Single-Domain split of OpenS2V-Eval.</p>
+        <p>DeSMo first trains a motion controller on static clips and ordinary dynamic videos to establish static and dynamic generation modes. It then freezes the controller and pretrained backbone and learns reference conditioning from image pairs under static supervision. An independent reference correction branch decouples reference computation from the controller’s intermediate representations, while a learnable aggregation head fuses their velocity predictions with that of the unmodified backbone. This design enables dedicated subject adaptation without paired target videos and supports dynamic video synthesis by switching the controller to its dynamic mode at inference. Built on Wan2.1-1.3B, DeSMo learns reference adaptation from 1.4M image pairs.</p>
+      </div>
+    </section>
+
+    <section class="section wrap" id="distribution" aria-labelledby="distribution-title">
+      <h2 id="distribution-title">Why Three Branches?</h2>
+      <p class="intro">Three velocity predictions combine subject adaptation, motion control, and the pretrained generation prior.</p>
+      <div class="distribution-grid">
+        <figure class="distribution-panel">
+          <h3>(a) Ref LoRA directly on Motion Controller</h3>
+          <a href="static/desmo/distribution-direct.svg" target="_blank" rel="noopener" aria-label="Enlarge the direct adaptation distribution diagram">
+            <img src="static/desmo/distribution-direct.svg" width="322" height="311" loading="lazy" alt="Direct adaptation uses a single reference velocity prediction, coupling subject learning and motion.">
+          </a>
+          <figcaption>Direct adaptation couples subject learning and motion.</figcaption>
+        </figure>
+        <figure class="distribution-panel">
+          <h3>(b) DeSMo w/o Base Generation</h3>
+          <a href="static/desmo/distribution-no-base.svg" target="_blank" rel="noopener" aria-label="Enlarge the two-branch distribution diagram">
+            <img src="static/desmo/distribution-no-base.svg" width="353" height="311" loading="lazy" alt="Two-branch aggregation combines reference and motion velocities without the original backbone prediction.">
+          </a>
+          <figcaption>Removing base generation loses the backbone’s contribution.</figcaption>
+        </figure>
+        <figure class="distribution-panel distribution-full">
+          <h3>(c) DeSMo (Full Framework)</h3>
+          <a href="static/desmo/distribution-full.svg" target="_blank" rel="noopener" aria-label="Enlarge the full DeSMo distribution diagram">
+            <img src="static/desmo/distribution-full.svg" width="316" height="311" loading="lazy" alt="Full DeSMo aggregates reference, motion, and base generation velocities, keeping the pretrained backbone contribution.">
+          </a>
+          <figcaption>Three branches preserve the pretrained generation prior.</figcaption>
+        </figure>
+      </div>
+      <div class="distribution-legend" aria-label="Velocity prediction legend">
+        <span><i class="legend-reference" aria-hidden="true"></i>Reference correction</span>
+        <span><i class="legend-motion" aria-hidden="true"></i>Motion controller</span>
+        <span><i class="legend-base" aria-hidden="true"></i>Base generation</span>
       </div>
     </section>
 
@@ -333,24 +369,24 @@
         <a href="static/desmo/overview.png" target="_blank" rel="noopener">
           <img src="static/desmo/overview.png" alt="Overview of DeSMo showing Stage I motion decoupling and Stage II reference decoupling." loading="lazy">
         </a>
-        <figcaption>Overview of DeSMo. (a) Stage I trains the motion controller on repeated images and dynamic videos. <var>M</var> denotes the LoRA scaling coefficient. (b) Stage II freezes the motion controller and base generation branches, and learns reference conditioning through an independent reference correction branch using image pairs. A learnable aggregation head fuses the predictions from all three branches.</figcaption>
+        <figcaption>Stage I learns motion control. Stage II learns subjects from image pairs and combines three velocity predictions.</figcaption>
       </figure>
       <div class="stages">
         <article>
           <h3>Stage I · Motion Decoupling</h3>
-          <p>We first decouple motion generation and control to leave reference learning focused on intra-frame consistency. As illustrated in Fig. 3(a), we train a motion controller to decouple motion by alternately using static videos composed of repeated copies of frames and normal T2V training videos. We inject LoRA into the original DiT blocks and switch between dynamic and static generation by adjusting the LoRA scale <var>M</var>, with <var>M</var> = +1 for static clips and <var>M</var> = −1 for dynamic videos.</p>
+          <p>Train a motion LoRA on repeated frames and dynamic videos: <var>M</var> = +1 for static generation, −1 for dynamic generation.</p>
         </article>
         <article>
           <h3>Stage II · Reference Decoupling</h3>
-          <p>The motion controller operates in the static mode to accommodate the image-derived targets. We take the VAE-encoded reference image as an additional input to reference attention, with Ref LoRA adapting only its tokens. Noisy latent tokens attend to both streams, while reference tokens attend only within their own stream. We apply a learnable aggregator to compute a weighted sum of branch predictions at the token level.</p>
+          <p>Freeze the motion controller and base generation branches. With <var>M</var> = +1, train an independent reference correction branch on image pairs. Ref LoRA adapts only reference tokens: video tokens attend to both streams, while reference tokens attend within their own stream. A learnable head fuses all three final velocity predictions per token.</p>
         </article>
       </div>
     </section>
 
     <section class="section band" id="comparison" aria-labelledby="comparison-title">
       <div class="wrap">
-        <h2 id="comparison-title">Qualitative comparisons</h2>
-        <p class="intro">Qualitative comparison of DeSMo with RefAlign, VACE, and Phantom on reference-to-video generation. RefAlign exhibits a pronounced copy-paste tendency, often retaining the reference pose and composition despite prompts requesting substantial changes.</p>
+        <h2 id="comparison-title">Comparisons</h2>
+        <p class="intro">Compare subject consistency, viewpoint changes, and motion.</p>
         <div class="choice-row" role="group" aria-label="Comparison example">
           <button type="button" data-case="shirt" aria-pressed="true">T-shirt</button>
           <button type="button" data-case="exercise" aria-pressed="false">Exercise</button>
@@ -384,63 +420,7 @@
       </div>
     </section>
 
-    <section class="section wrap" id="results" aria-labelledby="results-title">
-      <h2 id="results-title">Quantitative results</h2>
-      <p class="intro">This Table shows that our final image-only DeSMo model outperforms the compared 1.3B baselines on six of seven metrics, with clear gains in subject consistency and motion amplitude, while matching or exceeding 14B models with over 10× as many parameters on several metrics. Video SFT yields small gains in NexusScore and MotionSmooth, while the image-only model scores higher on the other five metrics, indicating that image-only subject learning already produces a high-performing subject-to-video model.</p>
-      <div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable benchmark table">
-        <table>
-          <caption>Quantitative comparison on the 90-case Single-Domain split of OpenS2V-Eval.</caption>
-          <thead>
-            <tr><th scope="col">Backbone</th><th scope="col">Method</th><th scope="col">NexusScore ↑</th><th scope="col">GMEScore ↑</th><th scope="col">MotionAmp ↑</th><th scope="col">MotionSmooth ↑</th><th scope="col">FaceSim ↑</th><th scope="col">CLIP-I ↑</th><th scope="col">DINO-I ↑</th></tr>
-          </thead>
-          <tbody>
-            <tr><th scope="rowgroup" rowspan="4">14B</th><th scope="row">VACE</th><td>47.14</td><td>67.10</td><td>26.10</td><td>94.49</td><td>50.75</td><td><strong>0.7155</strong></td><td>0.3973</td></tr>
-            <tr><th scope="row">Phantom</th><td>32.57</td><td><strong>69.98</strong></td><td>27.64</td><td>94.54</td><td>55.32</td><td>0.6704</td><td>0.2874</td></tr>
-            <tr><th scope="row">RefAlign</th><td>40.46</td><td>69.18</td><td>24.93</td><td><strong>97.44</strong></td><td><strong>57.14</strong></td><td>0.6998</td><td>0.3496</td></tr>
-            <tr><th scope="row">BindWeave</th><td><strong>51.24</strong></td><td>61.95</td><td><strong>32.98</strong></td><td>86.67</td><td>41.87</td><td>0.6928</td><td><strong>0.4054</strong></td></tr>
-          </tbody>
-          <tbody>
-            <tr><th scope="rowgroup" rowspan="5">1.3B</th><th scope="row">VACE</th><td>39.06</td><td>70.13</td><td>26.33</td><td>96.55</td><td>22.45</td><td>0.6402</td><td>0.2943</td></tr>
-            <tr><th scope="row">Phantom</th><td>32.65</td><td>68.82</td><td>24.73</td><td>94.85</td><td>42.05</td><td>0.6851</td><td>0.3139</td></tr>
-            <tr><th scope="row">RefAlign</th><td>43.09</td><td>67.53</td><td>30.27</td><td>94.83</td><td><strong>60.98</strong></td><td>0.6879</td><td>0.3467</td></tr>
-            <tr class="highlight"><th scope="row">DeSMo (image-only)</th><td>45.90</td><td><strong>73.14</strong></td><td><strong>33.87</strong></td><td>97.18</td><td>48.71</td><td><strong>0.7196</strong></td><td><strong>0.3728</strong></td></tr>
-            <tr class="highlight"><th scope="row">DeSMo + Video SFT</th><td><strong>46.22</strong></td><td>72.50</td><td>33.41</td><td><strong>97.34</strong></td><td>48.38</td><td>0.7174</td><td>0.3705</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="caption">Methods are grouped by backbone size (14B and 1.3B). Shaded rows denote the two DeSMo variants. Bold values indicate the best results within each group.</p>
-      <details>
-        <summary>Motion control scores over 100 held-out prompts</summary>
-        <div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable motion scores table">
-          <table>
-            <caption>Table 1. Motion control across LoRA scales. Scores are means over 100 held-out prompts multiplied by 100.</caption>
-            <thead><tr><th scope="col">LoRA scale</th><th scope="col">MotionAmp ↑</th><th scope="col">MotionSmooth ↑</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">+1</th><td>15.53</td><td>98.71</td></tr>
-              <tr><th scope="row">+0.5</th><td>57.53</td><td>93.14</td></tr>
-              <tr><th scope="row">−0.5</th><td>79.07</td><td>91.22</td></tr>
-              <tr><th scope="row">−1</th><td>86.81</td><td>91.32</td></tr>
-              <tr><th scope="row">Original WAN</th><td>76.03</td><td>91.06</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="motion">
-          <div>
-            <h3>Motion control evaluation</h3>
-            <p>We use 100 held-out text prompts from OpenVid to evaluate the motion smoothness and amplitude controlled by the motion controller at different LoRA scales <var>M</var>.</p>
-            <div class="choice-row" role="group" aria-label="Motion scale">
-              <button type="button" data-motion="static" aria-pressed="true">+1</button>
-              <button type="button" data-motion="half-static" aria-pressed="false">+0.5</button>
-              <button type="button" data-motion="half-dynamic" aria-pressed="false">−0.5</button>
-              <button type="button" data-motion="dynamic" aria-pressed="false">−1</button>
-              <button type="button" data-motion="wan" aria-pressed="false">Original WAN</button>
-            </div>
-            <p id="motion-description" class="status" aria-live="polite">M = +1 · Static mode</p>
-          </div>
-          <video id="motion-video" src="static/desmo/motion-static.mp4" poster="static/desmo/motion-static.jpg" autoplay muted loop playsinline controls preload="none" aria-label="Motion controller result"></video>
-        </div>
-      </details>
-    </section>
+
   </main>
 </body>
 </html>
