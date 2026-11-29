@@ -383,45 +383,44 @@
     </section>
 
     <section class="section band" id="comparison" aria-labelledby="comparison-title">
-      <div class="wrap">
+      <div class="wrap comparison-wrap">
         <h2 id="comparison-title">Comparisons</h2>
         <p class="intro">Compare subject consistency, viewpoint changes, and motion.</p>
-        <div class="choice-row" role="group" aria-label="Comparison example">
-          <button type="button" data-case="shirt" aria-pressed="true">T-shirt</button>
-          <button type="button" data-case="exercise" aria-pressed="false">Exercise</button>
-          <button type="button" data-case="ornament" aria-pressed="false">Ornament</button>
-          <button type="button" data-case="crown" aria-pressed="false">Crowned woman</button>
-          <button type="button" data-case="drill" aria-pressed="false">Drill</button>
-          <button type="button" data-case="cafe" aria-pressed="false">Man</button>
-        </div>
-        <blockquote id="comparison-prompt" class="prompt" aria-live="polite">A T-shirt lies on a rock as a gust lifts its loose hem and pulls the fabric taut.</blockquote>
-        <div class="comparison-scroll" tabindex="0" role="region" aria-label="Four-method video comparison">
         <div class="comparison-layout">
-          <figure class="reference">
-            <img id="comparison-reference" src="static/desmo/shirt-ref.jpg" alt="T-shirt reference image" loading="lazy">
-            <figcaption>Reference</figcaption>
-          </figure>
-          <div class="comparison-grid">
-          <figure>
-            <video data-method="phantom" src="static/desmo/shirt-phantom.mp4" poster="static/desmo/shirt-phantom.jpg" autoplay muted loop playsinline controls preload="none" aria-label="Phantom result"></video>
-            <figcaption>Phantom</figcaption>
-          </figure>
-          <figure>
-            <video data-method="refalign" src="static/desmo/shirt-refalign.mp4" poster="static/desmo/shirt-refalign.jpg" autoplay muted loop playsinline controls preload="none" aria-label="RefAlign result"></video>
-            <figcaption>RefAlign</figcaption>
-          </figure>
-          <figure>
-            <video data-method="vace" src="static/desmo/shirt-vace.mp4" poster="static/desmo/shirt-vace.jpg" autoplay muted loop playsinline controls preload="none" aria-label="VACE result"></video>
-            <figcaption>VACE</figcaption>
-          </figure>
-          <figure class="ours">
-            <video data-method="desmo" src="static/desmo/shirt-desmo.mp4" poster="static/desmo/shirt-desmo.jpg" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result"></video>
-            <figcaption>DeSMo</figcaption>
-          </figure>
+          <aside class="comparison-sidebar" aria-label="Comparison example and reference">
+            <div class="choice-row" role="group" aria-label="Comparison example">
+              <button type="button" data-case="shirt" aria-pressed="true">T-shirt</button>
+              <button type="button" data-case="exercise" aria-pressed="false">Exercise</button>
+              <button type="button" data-case="ornament" aria-pressed="false">Ornament</button>
+              <button type="button" data-case="crown" aria-pressed="false">Crowned woman</button>
+              <button type="button" data-case="drill" aria-pressed="false">Drill</button>
+              <button type="button" data-case="cafe" aria-pressed="false">Man</button>
+            </div>
+            <figure class="reference">
+              <img id="comparison-reference" src="static/desmo/shirt-ref.jpg" alt="T-shirt reference image" loading="lazy">
+              <figcaption>Reference</figcaption>
+            </figure>
+            <blockquote id="comparison-prompt" class="prompt" aria-live="polite">A T-shirt lies on a rock as a gust lifts its loose hem and pulls the fabric taut.</blockquote>
+          </aside>
+          <div class="comparison-grid" role="group" aria-label="Four-method video comparison">
+            <figure>
+              <video data-method="phantom" src="static/desmo/shirt-phantom.mp4" poster="static/desmo/shirt-phantom.jpg" autoplay muted loop playsinline controls preload="none" aria-label="Phantom result"></video>
+              <figcaption>Phantom</figcaption>
+            </figure>
+            <figure>
+              <video data-method="refalign" src="static/desmo/shirt-refalign.mp4" poster="static/desmo/shirt-refalign.jpg" autoplay muted loop playsinline controls preload="none" aria-label="RefAlign result"></video>
+              <figcaption>RefAlign</figcaption>
+            </figure>
+            <figure>
+              <video data-method="vace" src="static/desmo/shirt-vace.mp4" poster="static/desmo/shirt-vace.jpg" autoplay muted loop playsinline controls preload="none" aria-label="VACE result"></video>
+              <figcaption>VACE</figcaption>
+            </figure>
+            <figure class="ours">
+              <video data-method="desmo" src="static/desmo/shirt-desmo.mp4" poster="static/desmo/shirt-desmo.jpg" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result"></video>
+              <figcaption>DeSMo</figcaption>
+            </figure>
           </div>
         </div>
-        </div>
-
       </div>
     </section>
 
