@@ -325,6 +325,10 @@
 <path transform="matrix(1,0,0,-1,254.2531,62.182008)" d="M0 0 6.516 5.54 7.038-2.997Z" fill="#f04f5c" fill-rule="evenodd"/>
 <path transform="matrix(1,0,0,-1,254.2531,62.182008)" stroke-width="3.263" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#f04f5c" d="M0 0 6.516 5.54 7.038-2.997 0 0Z"/>
 <g clip-path="url(#clip_10)">
+<g id="convergence-arrow">
+  <title>Convergence toward the pretrained distribution</title>
+  <line x1="191.4911" y1="220.2805" x2="168.227" y2="82.583" stroke="#8A8F98" stroke-width="2.299" stroke-dasharray="9.195 6.896" marker-end="url(#convergence-arrowhead)"/>
+</g>
 <path transform="matrix(1,0,0,-1,191.4911,223.6555)" d="M0 0C.895 0 1.754 .356 2.386 .989 3.019 1.621 3.375 2.48 3.375 3.375 3.375 4.27 3.019 5.129 2.386 5.761 1.754 6.394 .895 6.75 0 6.75-.895 6.75-1.754 6.394-2.387 5.761-3.019 5.129-3.375 4.27-3.375 3.375-3.375 2.48-3.019 1.621-2.387 .989-1.754 .356-.895 0 0 0" fill="#282c33" fill-rule="evenodd"/>
 <path transform="matrix(1,0,0,-1,191.4911,223.6555)" stroke-width="1.013" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#ffffff" d="M0 0C.895 0 1.754 .356 2.386 .989 3.019 1.621 3.375 2.48 3.375 3.375 3.375 4.27 3.019 5.129 2.386 5.761 1.754 6.394 .895 6.75 0 6.75-.895 6.75-1.754 6.394-2.387 5.761-3.019 5.129-3.375 4.27-3.375 3.375-3.375 2.48-3.019 1.621-2.387 .989-1.754 .356-.895 0 0 0Z"/>
 </g>
@@ -810,4 +814,5 @@
 <use data-text=")" xlink:href="#font_4_12" transform="matrix(22.68,0,0,-22.68,542.7825,301.0366)" fill="#43536b"/>
 </g>
 </g>
-<defs id="convergence-arrow-defs"><marker id="convergence-arrowhead" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 0 L 6 3 L 0 6 Z" fill="#8A8F98"/></marker></defs><g id="convergence-arrow"><title>Convergence toward the pretrained distribution</title><line x1="190.839" y1="224.773" x2="168.227" y2="82.583" stroke="#8A8F98" stroke-width="2.299" stroke-dasharray="9.195 6.896" marker-end="url(#convergence-arrowhead)"/></g></svg>
+<defs id="convergence-arrow-defs"><marker id="convergence-arrowhead" viewBox="0 0 6 6" refX="5.5" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 0 L 6 3 L 0 6 Z" fill="#8A8F98"/></marker></defs>
+</svg>
