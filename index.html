@@ -1,520 +1,389 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <!-- Primary Meta Tags -->
-  <!-- TODO: Replace with your paper title and author names -->
-  <meta name="title" content="PAPER_TITLE - AUTHOR_NAMES">
-  <!-- TODO: Write a compelling 150-160 character description of your research -->
-  <meta name="description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Add 5-10 relevant keywords for your research area -->
-  <meta name="keywords" content="KEYWORD1, KEYWORD2, KEYWORD3, machine learning, computer vision, AI">
-  <!-- TODO: List all authors -->
-  <meta name="author" content="FIRST_AUTHOR_NAME, SECOND_AUTHOR_NAME">
-  <meta name="robots" content="index, follow">
-  <meta name="language" content="English">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="article">
-  <!-- TODO: Replace with your institution or lab name -->
-  <meta property="og:site_name" content="INSTITUTION_OR_LAB_NAME">
-  <!-- TODO: Same as paper title above -->
-  <meta property="og:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta property="og:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Replace with your actual website URL -->
-  <meta property="og:url" content="https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE">
-  <!-- TODO: Create a 1200x630px preview image and update path -->
-  <meta property="og:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="PAPER_TITLE - Research Preview">
-  <meta property="article:published_time" content="2024-01-01T00:00:00.000Z">
-  <meta property="article:author" content="FIRST_AUTHOR_NAME">
-  <meta property="article:section" content="Research">
-  <meta property="article:tag" content="KEYWORD1">
-  <meta property="article:tag" content="KEYWORD2">
-
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image">
-  <!-- TODO: Replace with your lab/institution Twitter handle -->
-  <meta name="twitter:site" content="@YOUR_TWITTER_HANDLE">
-  <!-- TODO: Replace with first author's Twitter handle -->
-  <meta name="twitter:creator" content="@AUTHOR_TWITTER_HANDLE">
-  <!-- TODO: Same as paper title above -->
-  <meta name="twitter:title" content="PAPER_TITLE">
-  <!-- TODO: Same as description above -->
-  <meta name="twitter:description" content="BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS">
-  <!-- TODO: Same as social preview image above -->
-  <meta name="twitter:image" content="https://YOUR_DOMAIN.com/static/images/social_preview.png">
-  <meta name="twitter:image:alt" content="PAPER_TITLE - Research Preview">
-
-  <!-- Academic/Research Specific -->
-  <meta name="citation_title" content="PAPER_TITLE">
-  <meta name="citation_author" content="FIRST_AUTHOR_LAST, FIRST_AUTHOR_FIRST">
-  <meta name="citation_author" content="SECOND_AUTHOR_LAST, SECOND_AUTHOR_FIRST">
-  <meta name="citation_publication_date" content="2024">
-  <meta name="citation_conference_title" content="CONFERENCE_NAME">
-  <meta name="citation_pdf_url" content="https://YOUR_DOMAIN.com/static/pdfs/paper.pdf">
-  
-  <!-- Additional SEO -->
-  <meta name="theme-color" content="#2563eb">
-  <meta name="msapplication-TileColor" content="#2563eb">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  
-  <!-- Preconnect for performance -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://ajax.googleapis.com">
-  <link rel="preconnect" href="https://documentcloud.adobe.com">
-  <link rel="preconnect" href="https://cdn.jsdelivr.net">
-
-
-  <!-- TODO: Replace with your paper title and authors -->
-  <title>PAPER_TITLE - AUTHOR_NAMES | Academic Research</title>
-  
-  <!-- Favicon and App Icons -->
-  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
-  <link rel="apple-touch-icon" href="static/images/favicon.ico">
-  
-  <!-- Critical CSS - Load synchronously -->
-  <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-  
-  <!-- Non-critical CSS - Load asynchronously -->
-  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  
-  <!-- Fallback for browsers that don't support preload -->
-  <noscript>
-    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  </noscript>
-  
-  <!-- Fonts - Optimized loading -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  
-  <!-- Defer non-critical JavaScript -->
-  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script defer src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
-  <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script defer src="static/js/bulma-carousel.min.js"></script>
-  <script defer src="static/js/bulma-slider.min.js"></script>
-  <script defer src="static/js/index.js"></script>
-  
-  <!-- Structured Data for Academic Papers -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ScholarlyArticle",
-    "headline": "PAPER_TITLE",
-    "description": "BRIEF_DESCRIPTION_OF_YOUR_RESEARCH_CONTRIBUTION_AND_FINDINGS",
-    "author": [
-      {
-        "@type": "Person",
-        "name": "FIRST_AUTHOR_NAME",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "INSTITUTION_NAME"
-        }
-      },
-      {
-        "@type": "Person",
-        "name": "SECOND_AUTHOR_NAME",
-        "affiliation": {
-          "@type": "Organization",
-          "name": "INSTITUTION_NAME"
-        }
-      }
-    ],
-    "datePublished": "2024-01-01",
-    "publisher": {
-      "@type": "Organization",
-      "name": "CONFERENCE_OR_JOURNAL_NAME"
-    },
-    "url": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE",
-    "image": "https://YOUR_DOMAIN.com/static/images/social_preview.png",
-    "keywords": ["KEYWORD1", "KEYWORD2", "KEYWORD3", "machine learning", "computer vision"],
-    "abstract": "FULL_ABSTRACT_TEXT_HERE",
-    "citation": "BIBTEX_CITATION_HERE",
-    "isAccessibleForFree": true,
-    "license": "https://creativecommons.org/licenses/by/4.0/",
-    "mainEntity": {
-      "@type": "WebPage",
-      "@id": "https://YOUR_DOMAIN.com/YOUR_PROJECT_PAGE"
-    },
-    "about": [
-      {
-        "@type": "Thing",
-        "name": "RESEARCH_AREA_1"
-      },
-      {
-        "@type": "Thing", 
-        "name": "RESEARCH_AREA_2"
-      }
-    ]
-  }
-  </script>
-  
-  <!-- Website/Organization Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "INSTITUTION_OR_LAB_NAME",
-    "url": "https://YOUR_INSTITUTION_WEBSITE.com",
-    "logo": "https://YOUR_DOMAIN.com/static/images/favicon.ico",
-    "sameAs": [
-      "https://twitter.com/YOUR_TWITTER_HANDLE",
-      "https://github.com/YOUR_GITHUB_USERNAME"
-    ]
-  }
-  </script>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="DeSMo learns reference conditioning from image pairs for subject-driven video generation.">
+  <title>DeSMo: Unlocking the Potential of Image Data for Video DiTs via Decoupling Subject-Motion</title>
+  <link rel="stylesheet" href="static/desmo.css">
+  <script src="static/desmo.js" defer></script>
 </head>
 <body>
-
-
-  <!-- Scroll to Top Button -->
-  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
-    <i class="fas fa-chevron-up"></i>
-  </button>
-
-  <!-- More Works Dropdown -->
-  <div class="more-works-container">
-    <button class="more-works-btn" onclick="toggleMoreWorks()" title="View More Works from Our Lab">
-      <i class="fas fa-flask"></i>
-      More Works
-      <i class="fas fa-chevron-down dropdown-arrow"></i>
-    </button>
-    <div class="more-works-dropdown" id="moreWorksDropdown">
-      <div class="dropdown-header">
-        <h4>More Works from Our Lab</h4>
-        <button class="close-btn" onclick="toggleMoreWorks()">
-          <i class="fas fa-times"></i>
-        </button>
+  <header class="masthead">
+    <nav class="wrap nav" aria-label="Sections">
+      <a class="brand" href="#top">DeSMo</a>
+      <div class="nav-links">
+        <a href="#showcase">Showcase</a>
+        <a href="#abstract">Abstract</a>
+        <a href="#method">Method</a>
+        <a href="#comparison">Results</a>
       </div>
-      <div class="works-list">
-        <!-- TODO: Replace with your lab's related works -->
-        <a href="https://arxiv.org/abs/PAPER_ID_1" class="work-item" target="_blank">
-          <div class="work-info">
-            <!-- TODO: Replace with actual paper title -->
-            <h5>Paper Title 1</h5>
-            <!-- TODO: Replace with brief description -->
-            <p>Brief description of the work and its main contribution.</p>
-            <!-- TODO: Replace with venue and year -->
-            <span class="work-venue">Conference/Journal 2024</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <!-- TODO: Add more related works or remove extra items -->
-        <a href="https://arxiv.org/abs/PAPER_ID_2" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 2</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <a href="https://arxiv.org/abs/PAPER_ID_3" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 3</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="title">
+      <p class="eyebrow">Subject-to-video generation</p>
+      <h1 id="title"><span>DeSMo:</span> Unlocking the Potential of Image Data for Video DiTs via Decoupling Subject-Motion</h1>
+      <p class="lede">DeSMo learns reference conditioning from image pairs for subject-driven video generation.</p>
+      <div class="facts" aria-label="Model and evaluation">
+        <span><strong>1.4M</strong> reference–target image pairs</span>
+        <span><strong>Wan2.1-1.3B</strong> backbone</span>
+        <span>Outperforms evaluated 1.3B baselines on <strong>6 of 7</strong> metrics</span>
       </div>
-    </div>
-  </div>
+      <figure class="paper-figure teaser">
+        <a href="static/desmo/teaser.webp" target="_blank" rel="noopener">
+          <img src="static/desmo/teaser.webp" alt="DeSMo learns reference conditioning from image pairs for subject-driven video generation.">
+        </a>
+        <figcaption>By decoupling motion control from reference conditioning, DeSMo learns to preserve the reference subject from 1.4M reference–target image pairs while retaining the motion capabilities of the pretrained Wan2.1-1.3B video model.</figcaption>
+      </figure>
+    </section>
 
-  <main id="main-content">
-  <section class="hero">
-    <div class="hero-body">
-      <div class="container is-max-desktop">
-        <div class="columns is-centered">
-          <div class="column has-text-centered">
-            <!-- TODO: Replace with your paper title -->
-            <h1 class="title is-1 publication-title">Academic Project Page</h1>
-            <div class="is-size-5 publication-authors">
-              <!-- TODO: Replace with your paper authors and their personal links -->
-              <span class="author-block">
-                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">First Author</a><sup>*</sup>,</span>
-                <span class="author-block">
-                  <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Second Author</a><sup>*</sup>,</span>
-                  <span class="author-block">
-                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Third Author</a>
-                  </span>
-                  </div>
-
-                  <div class="is-size-5 publication-authors">
-                    <!-- TODO: Replace with your institution and conference/journal info -->
-                    <span class="author-block">Institution Name<br>Conference name and year</span>
-                    <!-- TODO: Remove this line if no equal contribution -->
-                    <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span>
-                  </div>
-
-                  <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- TODO: Update with your arXiv paper ID -->
-                      <span class="link-block">
-                        <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank"
-                        class="external-link button is-normal is-rounded is-dark">
-                        <span class="icon">
-                          <i class="fas fa-file-pdf"></i>
-                        </span>
-                        <span>Paper</span>
-                      </a>
-                    </span>
-
-                    <!-- TODO: Add your supplementary material PDF or remove this section -->
-                    <span class="link-block">
-                      <a href="static/pdfs/supplementary_material.pdf" target="_blank"
-                      class="external-link button is-normal is-rounded is-dark">
-                      <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
-                      </span>
-                      <span>Supplementary</span>
-                    </a>
-                  </span>
-
-                  <!-- TODO: Replace with your GitHub repository URL -->
-                  <span class="link-block">
-                    <a href="https://github.com/YOUR REPO HERE" target="_blank"
-                    class="external-link button is-normal is-rounded is-dark">
-                    <span class="icon">
-                      <i class="fab fa-github"></i>
-                    </span>
-                    <span>Code</span>
-                  </a>
-                </span>
-
-                <!-- TODO: Update with your arXiv paper ID -->
-                <span class="link-block">
-                  <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"
-                  class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                    <i class="ai ai-arxiv"></i>
-                  </span>
-                  <span>arXiv</span>
-                </a>
-              </span>
+    <section class="section showcase-section wrap" id="showcase" aria-labelledby="showcase-title">
+      <h2 id="showcase-title">Video showcase</h2>
+      <p class="intro" id="showcase-description">24 examples with the reference image on the left and DeSMo’s output on the right. Scroll horizontally to browse.</p>
+      <div class="showcase" tabindex="0" role="region" aria-label="Scrollable video showcase" aria-describedby="showcase-description">
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="426" height="640" src="static/desmo/coffee-ref.jpg" alt="Woman holding a white cup reference image">
             </div>
+            <video width="640" height="362" src="static/desmo/coffee.mp4?v=2" poster="static/desmo/coffee.jpg?v=2" autoplay muted loop playsinline controls preload="metadata" aria-label="DeSMo result: Woman holding a white cup"></video>
           </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- Teaser video-->
-<section class="hero teaser">
-  <div class="container is-max-desktop">
-    <div class="hero-body">
-      <!-- TODO: Replace with your teaser video -->
-      <video poster="" id="tree" autoplay controls muted loop height="100%" preload="metadata">
-        <!-- TODO: Add your video file path here -->
-        <source src="static/videos/banner_video.mp4" type="video/mp4">
-      </video>
-      <!-- TODO: Replace with your video description -->
-      <h2 class="subtitle has-text-centered">
-        Aliquam vitae elit ullamcorper tellus egestas pellentesque. Ut lacus tellus, maximus vel lectus at, placerat pretium mi. Maecenas dignissim tincidunt vestibulum. Sed consequat hendrerit nisl ut maximus. 
-      </h2>
-    </div>
-  </div>
-</section>
-<!-- End teaser video -->
-
-<!-- Paper abstract -->
-<section class="section hero is-light">
-  <div class="container is-max-desktop">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Abstract</h2>
-        <div class="content has-text-justified">
-          <!-- TODO: Replace with your paper abstract -->
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper tellus sed ante aliquam tempus. Etiam porttitor urna feugiat nibh elementum, et tempor dolor mattis. Donec accumsan enim augue, a vulputate nisi sodales sit amet. Proin bibendum ex eget mauris cursus euismod nec et nibh. Maecenas ac gravida ante, nec cursus dui. Vivamus purus nibh, placerat ac purus eget, sagittis vestibulum metus. Sed vestibulum bibendum lectus gravida commodo. Pellentesque auctor leo vitae sagittis suscipit.
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<!-- End paper abstract -->
-
-
-<!-- Image carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <div id="results-carousel" class="carousel results-carousel">
-       <div class="item">
-        <!-- TODO: Replace with your research result images -->
-        <img src="static/images/carousel1.jpg" alt="First research result visualization" loading="lazy"/>
-        <!-- TODO: Replace with description of this result -->
-        <h2 class="subtitle has-text-centered">
-          First image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel2.jpg" alt="Second research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-          Second image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel3.jpg" alt="Third research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-         Third image description.
-       </h2>
-     </div>
-     <div class="item">
-      <!-- Your image here -->
-      <img src="static/images/carousel4.jpg" alt="Fourth research result visualization" loading="lazy"/>
-      <h2 class="subtitle has-text-centered">
-        Fourth image description.
-      </h2>
-    </div>
-  </div>
-</div>
-</div>
-</section>
-<!-- End image carousel -->
-
-
-
-
-<!-- Youtube video -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- Paper video. -->
-      <h2 class="title is-3">Video Presentation</h2>
-      <div class="columns is-centered has-text-centered">
-        <div class="column is-four-fifths">
-          
-          <div class="publication-video">
-            <!-- TODO: Replace with your YouTube video ID -->
-            <iframe src="https://www.youtube.com/embed/JkaxUblCGz0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          <figcaption>The woman takes a sip from a white cup.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="457" height="640" src="static/desmo/rooftop-ref.jpg" alt="Woman on a rooftop reference image">
+            </div>
+            <video width="614" height="370" src="static/desmo/rooftop.mp4?v=2" poster="static/desmo/rooftop.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Woman on a rooftop"></video>
           </div>
-        </div>
+          <figcaption>A woman faces the camera on a rooftop, then looks down and gives a broad smile.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="640" height="427" src="static/desmo/vintage-camera-ref.jpg" alt="Vintage camera reference image">
+            </div>
+            <video width="640" height="362" src="static/desmo/vintage-camera.mp4?v=2" poster="static/desmo/vintage-camera.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Vintage camera"></video>
+          </div>
+          <figcaption>Two hands hold a vintage camera in a street, making small adjustments to its position.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="480" height="640" src="static/desmo/smile-ref.jpg" alt="Portrait of the smiling woman reference image" loading="lazy">
+            </div>
+            <video width="640" height="362" src="static/desmo/smile.mp4?v=2" poster="static/desmo/smile.jpg?v=2" autoplay muted loop playsinline controls preload="metadata" aria-label="DeSMo result: Portrait of the smiling woman"></video>
+          </div>
+          <figcaption>She raises a hand to her chest, and smiles.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="427" height="640" src="static/desmo/balcony-ref.jpg" alt="Woman in blue on a balcony reference image" loading="lazy">
+            </div>
+            <video width="640" height="362" src="static/desmo/balcony.mp4?v=2" poster="static/desmo/balcony.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Woman in blue on a balcony"></video>
+          </div>
+          <figcaption>A woman in blue sways by a balcony railing, moving her arms as her long sleeves shift.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="640" height="585" src="static/desmo/gramophone-ref.jpg" alt="Brass gramophone reference image" loading="lazy">
+            </div>
+            <video width="640" height="362" src="static/desmo/gramophone.mp4?v=2" poster="static/desmo/gramophone.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Brass gramophone"></video>
+          </div>
+          <figcaption>A hand reaches toward a brass gramophone, adjusts it briefly and then pulls away.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="426" height="640" src="static/desmo/dance-ref.jpg" alt="Portrait of the dancer reference image" loading="lazy">
+            </div>
+            <video width="640" height="370" src="static/desmo/dance.mp4?v=2" poster="static/desmo/dance.jpg?v=2" autoplay muted loop playsinline controls preload="metadata" aria-label="DeSMo result: Portrait of the dancer"></video>
+          </div>
+          <figcaption>The woman lifts both hands to the beat, then swings her arms outward.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="440" height="418" src="static/desmo/candle-ref.jpg" alt="Woman by a candle reference image" loading="lazy">
+            </div>
+            <video width="640" height="352" src="static/desmo/candle.mp4?v=2" poster="static/desmo/candle.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Woman by a candle"></video>
+          </div>
+          <figcaption>A woman leans toward a candle on the table, purses her lips and blows toward its flame.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="640" height="616" src="static/desmo/ceramic-vase-ref.jpg" alt="Ceramic vase reference image" loading="lazy">
+            </div>
+            <video width="640" height="362" src="static/desmo/ceramic-vase.mp4?v=2" poster="static/desmo/ceramic-vase.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Ceramic vase"></video>
+          </div>
+          <figcaption>A ceramic vase sits on a sunlit countertop, as a hand reaches in and touches its side.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="435" height="583" src="static/desmo/group-photo-ref.jpg" alt="Man holding a group photograph reference image" loading="lazy">
+            </div>
+            <video width="640" height="358" src="static/desmo/group-photo.mp4?v=2" poster="static/desmo/group-photo.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Man holding a group photograph"></video>
+          </div>
+          <figcaption>A man holds a group photo at his chest, looking from the photo to the camera.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="427" height="640" src="static/desmo/lilacs-ref.jpg" alt="Woman among lilac flowers reference image" loading="lazy">
+            </div>
+            <video width="640" height="362" src="static/desmo/lilacs.mp4?v=2" poster="static/desmo/lilacs.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Woman among lilac flowers"></video>
+          </div>
+          <figcaption>A woman reaches for a branch of lilac flowers, lifts it and leans closer among the blossoms.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="640" height="427" src="static/desmo/bucket-hat-ref.jpg" alt="Floral bucket hat reference image" loading="lazy">
+            </div>
+            <video width="640" height="370" src="static/desmo/bucket-hat.mp4?v=2" poster="static/desmo/bucket-hat.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Floral bucket hat"></video>
+          </div>
+          <figcaption>A hand reaches beneath a floral bucket hat, briefly touching the brim before moving away.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="640" height="585" src="static/desmo/teddy-paw-ref.jpg" alt="Seated teddy bear reference image" loading="lazy">
+            </div>
+            <video width="640" height="362" src="static/desmo/teddy-paw.mp4?v=2" poster="static/desmo/teddy-paw.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Seated teddy bear"></video>
+          </div>
+          <figcaption>A hand lifts and lowers a teddy bear's paw, while the bear sits on a wooden surface.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="305" height="402" src="static/desmo/gemstone-armor-ref.jpg" alt="Woman in gemstone armor reference image" loading="lazy">
+            </div>
+            <video width="640" height="360" src="static/desmo/gemstone-armor.mp4?v=2" poster="static/desmo/gemstone-armor.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Woman in gemstone armor"></video>
+          </div>
+          <figcaption>A woman in gemstone armor stands amid falling cherry blossoms.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="640" height="640" src="static/desmo/instant-camera-ref.jpg" alt="Instant camera among printed photographs reference image" loading="lazy">
+            </div>
+            <video width="640" height="362" src="static/desmo/instant-camera.mp4?v=2" poster="static/desmo/instant-camera.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Instant camera among printed photographs"></video>
+          </div>
+          <figcaption>An instant camera rests among old prints, as a hand lifts a photograph in front of it.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="513" height="640" src="static/desmo/winter-portrait-ref.jpg" alt="Man in a winter hat reference image" loading="lazy">
+            </div>
+            <video width="640" height="362" src="static/desmo/winter-portrait.mp4?v=2" poster="static/desmo/winter-portrait.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Man in a winter hat"></video>
+          </div>
+          <figcaption>A man in a winter hat smiles, talking among trees in a snowy park.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="640" height="640" src="static/desmo/canvas-ref.jpg" alt="Bearded painter at a canvas reference image" loading="lazy">
+            </div>
+            <video width="640" height="362" src="static/desmo/canvas.mp4?v=2" poster="static/desmo/canvas.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Bearded painter at a canvas"></video>
+          </div>
+          <figcaption>A bearded man works at an upright canvas, brushing paint across its orange surface.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="640" height="640" src="static/desmo/sneakers-ref.jpg" alt="Red-and-black sneakers reference image" loading="lazy">
+            </div>
+            <video width="640" height="362" src="static/desmo/sneakers.mp4?v=2" poster="static/desmo/sneakers.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Red-and-black sneakers"></video>
+          </div>
+          <figcaption>Red-and-black sneakers move on a court, one foot lifting and stepping beside the other.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="443" height="610" src="static/desmo/microphone-ref.jpg" alt="Man wearing headphones at a microphone reference image" loading="lazy">
+            </div>
+            <video width="640" height="362" src="static/desmo/microphone.mp4?v=2" poster="static/desmo/microphone.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Man wearing headphones at a microphone"></video>
+          </div>
+          <figcaption>A man in headphones talks into a microphone, smiling and gesturing under neon lights.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="640" height="467" src="static/desmo/guitar-ref.jpg" alt="Man with an acoustic guitar reference image" loading="lazy">
+            </div>
+            <video width="640" height="360" src="static/desmo/guitar.mp4?v=2" poster="static/desmo/guitar.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Man with an acoustic guitar"></video>
+          </div>
+          <figcaption>A man plays an acoustic guitar by the sea, moving his hands over the strings at sunset.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="495" height="640" src="static/desmo/autumn-portrait-ref.jpg" alt="Woman beneath autumn trees reference image" loading="lazy">
+            </div>
+            <video width="640" height="362" src="static/desmo/autumn-portrait.mp4?v=2" poster="static/desmo/autumn-portrait.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Woman beneath autumn trees"></video>
+          </div>
+          <figcaption>She looks around beneath autumn trees, then lowers her gaze as leaves drift past.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="640" height="640" src="static/desmo/teapot-ref.jpg" alt="Brown teapot reference image" loading="lazy">
+            </div>
+            <video width="640" height="362" src="static/desmo/teapot.mp4?v=2" poster="static/desmo/teapot.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Brown teapot"></video>
+          </div>
+          <figcaption>A hand grasps the lid of a brown teapot, lifts it away and reveals steam rising inside.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="640" height="640" src="static/desmo/orange-ref.jpg" alt="Bowl of citrus fruit reference image" loading="lazy">
+            </div>
+            <video width="640" height="362" src="static/desmo/orange.mp4?v=2" poster="static/desmo/orange.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Bowl of citrus fruit"></video>
+          </div>
+          <figcaption>A hand reaches into a bowl of citrus fruit, grasps an orange and lifts it above the rim.</figcaption>
+        </figure>
+        <figure>
+          <div class="sample">
+            <div class="sample-reference">
+              <img width="427" height="640" src="static/desmo/puppy-ref.jpg" alt="Puppy reference image" loading="lazy">
+            </div>
+            <video width="640" height="360" src="static/desmo/puppy.mp4?v=2" poster="static/desmo/puppy.jpg?v=2" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result: Puppy"></video>
+          </div>
+          <figcaption>A puppy turns its head toward the flowers, leans in to sniff a flower.</figcaption>
+        </figure>
       </div>
-    </div>
-  </div>
-</section>
-<!-- End youtube video -->
+    </section>
 
-
-<!-- Video carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title is-3">Another Carousel</h2>
-      <div id="results-carousel" class="carousel results-carousel">
-        <div class="item item-video1">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel1.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video2">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel2.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div class="item item-video3">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel3.mp4" type="video/mp4">
-          </video>
-        </div>
+    <section class="section band" id="abstract" aria-labelledby="abstract-title">
+      <div class="wrap prose">
+        <h2 id="abstract-title">Abstract</h2>
+        <p>Subject-to-video (S2V) generation requires preserving a reference subject’s identity while synthesizing text-guided actions in new contexts. Existing training pipelines commonly learn reference conditioning from image–video pairs, tying the scale and diversity of subject supervision to the availability of suitable target videos. We observe that image pairs depicting the same subject across poses, viewpoints, or scenes already reveal which appearance cues should persist through visual changes, while pretrained video models provide a prior for temporal dynamics. Motivated by this complementarity, we introduce Decoupling of Subject and Motion (DeSMo), a novel S2V framework that learns reference conditioning from large-scale image pairs while preserving pretrained motion generation capabilities.</p>
+        <p>DeSMo first trains a motion controller on static clips and ordinary dynamic videos to establish static and dynamic generation modes. It then freezes the controller and pretrained backbone and learns reference conditioning from image pairs under static supervision. An independent reference correction branch decouples reference computation from the controller’s intermediate representations, while a learnable aggregation head fuses their velocity predictions with that of the unmodified backbone. This design enables dedicated subject adaptation without paired target videos and supports dynamic video synthesis by switching the controller to its dynamic mode at inference. Built on Wan2.1-1.3B and trained with 1.4M image pairs for reference adaptation, DeSMo outperforms the evaluated 1.3B baselines on six of seven metrics on the Single-Domain split of OpenS2V-Eval.</p>
       </div>
-    </div>
-  </div>
-</section>
-<!-- End video carousel -->
+    </section>
 
-
-
-
-
-
-<!-- Paper poster -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <h2 class="title">Poster</h2>
-
-      <!-- TODO: Replace with your poster PDF -->
-      <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
-          </iframe>
-        
+    <section class="section wrap" id="method" aria-labelledby="method-title">
+      <h2 id="method-title">Method</h2>
+      <figure class="paper-figure">
+        <a href="static/desmo/overview.png" target="_blank" rel="noopener">
+          <img src="static/desmo/overview.png" alt="Overview of DeSMo showing Stage I motion decoupling and Stage II reference decoupling." loading="lazy">
+        </a>
+        <figcaption>Overview of DeSMo. (a) Stage I trains the motion controller on repeated images and dynamic videos. <var>M</var> denotes the LoRA scaling coefficient. (b) Stage II freezes the motion controller and base generation branches, and learns reference conditioning through an independent reference correction branch using image pairs. A learnable aggregation head fuses the predictions from all three branches.</figcaption>
+      </figure>
+      <div class="stages">
+        <article>
+          <h3>Stage I · Motion Decoupling</h3>
+          <p>We first decouple motion generation and control to leave reference learning focused on intra-frame consistency. As illustrated in Fig. 3(a), we train a motion controller to decouple motion by alternately using static videos composed of repeated copies of frames and normal T2V training videos. We inject LoRA into the original DiT blocks and switch between dynamic and static generation by adjusting the LoRA scale <var>M</var>, with <var>M</var> = +1 for static clips and <var>M</var> = −1 for dynamic videos.</p>
+        </article>
+        <article>
+          <h3>Stage II · Reference Decoupling</h3>
+          <p>The motion controller operates in the static mode to accommodate the image-derived targets. We take the VAE-encoded reference image as an additional input to reference attention, with Ref LoRA adapting only its tokens. Noisy latent tokens attend to both streams, while reference tokens attend only within their own stream. We apply a learnable aggregator to compute a weighted sum of branch predictions at the token level.</p>
+        </article>
       </div>
-    </div>
-  </section>
-<!--End paper poster -->
+    </section>
 
-
-
-<!--BibTex citation -->
-  <section class="section" id="BibTeX">
-    <div class="container is-max-desktop content">
-      <div class="bibtex-header">
-        <h2 class="title">BibTeX</h2>
-        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
-          <i class="fas fa-copy"></i>
-          <span class="copy-text">Copy</span>
-        </button>
-      </div>
-      <pre id="bibtex-code"><code>@article{YourPaperKey2024,
-  title={Your Paper Title Here},
-  author={First Author and Second Author and Third Author},
-  journal={Conference/Journal Name},
-  year={2024},
-  url={https://your-domain.com/your-project-page}
-}</code></pre>
-    </div>
-</section>
-<!--End BibTex citation -->
-
-
-  <footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-
-          <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
-            Commons Attribution-ShareAlike 4.0 International License</a>.
-          </p>
-
+    <section class="section band" id="comparison" aria-labelledby="comparison-title">
+      <div class="wrap">
+        <h2 id="comparison-title">Qualitative comparisons</h2>
+        <p class="intro">Qualitative comparison of DeSMo with RefAlign, VACE, and Phantom on reference-to-video generation. RefAlign exhibits a pronounced copy-paste tendency, often retaining the reference pose and composition despite prompts requesting substantial changes.</p>
+        <div class="choice-row" role="group" aria-label="Comparison example">
+          <button type="button" data-case="shirt" aria-pressed="true">T-shirt</button>
+          <button type="button" data-case="exercise" aria-pressed="false">Exercise</button>
+          <button type="button" data-case="ornament" aria-pressed="false">Ornament</button>
+          <button type="button" data-case="crown" aria-pressed="false">Crowned woman</button>
         </div>
+        <blockquote id="comparison-prompt" class="prompt" aria-live="polite">A T-shirt lies on a rock as a gust lifts its loose hem and pulls the fabric taut.</blockquote>
+        <div class="comparison-grid">
+          <figure class="reference">
+            <img id="comparison-reference" src="static/desmo/shirt-ref.jpg" alt="T-shirt reference image" loading="lazy">
+            <figcaption>Reference</figcaption>
+          </figure>
+          <figure class="ours">
+            <video data-method="desmo" src="static/desmo/shirt-desmo.mp4" poster="static/desmo/shirt-desmo.jpg" autoplay muted loop playsinline controls preload="none" aria-label="DeSMo result"></video>
+            <figcaption>DeSMo</figcaption>
+          </figure>
+          <figure>
+            <video data-method="refalign" src="static/desmo/shirt-refalign.mp4" poster="static/desmo/shirt-refalign.jpg" autoplay muted loop playsinline controls preload="none" aria-label="RefAlign result"></video>
+            <figcaption>RefAlign</figcaption>
+          </figure>
+          <figure>
+            <video data-method="vace" src="static/desmo/shirt-vace.mp4" poster="static/desmo/shirt-vace.jpg" autoplay muted loop playsinline controls preload="none" aria-label="VACE result"></video>
+            <figcaption>VACE</figcaption>
+          </figure>
+          <figure>
+            <video data-method="phantom" src="static/desmo/shirt-phantom.mp4" poster="static/desmo/shirt-phantom.jpg" autoplay muted loop playsinline controls preload="none" aria-label="Phantom result"></video>
+            <figcaption>Phantom</figcaption>
+          </figure>
+        </div>
+
       </div>
-    </div>
-  </div>
-</footer>
+    </section>
 
-<!-- Statcounter tracking code -->
-  
-<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
-
-    <!-- End of Statcounter Code -->
-
-  </body>
-  </html>
+    <section class="section wrap" id="results" aria-labelledby="results-title">
+      <h2 id="results-title">Quantitative results</h2>
+      <p class="intro">This Table shows that our final image-only DeSMo model outperforms the compared 1.3B baselines on six of seven metrics, with clear gains in subject consistency and motion amplitude, while matching or exceeding 14B models with over 10× as many parameters on several metrics. Video SFT yields small gains in NexusScore and MotionSmooth, while the image-only model scores higher on the other five metrics, indicating that image-only subject learning already produces a high-performing subject-to-video model.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable benchmark table">
+        <table>
+          <caption>Quantitative comparison on the 90-case Single-Domain split of OpenS2V-Eval.</caption>
+          <thead>
+            <tr><th scope="col">Backbone</th><th scope="col">Method</th><th scope="col">NexusScore ↑</th><th scope="col">GMEScore ↑</th><th scope="col">MotionAmp ↑</th><th scope="col">MotionSmooth ↑</th><th scope="col">FaceSim ↑</th><th scope="col">CLIP-I ↑</th><th scope="col">DINO-I ↑</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="rowgroup" rowspan="4">14B</th><th scope="row">VACE</th><td>47.14</td><td>67.10</td><td>26.10</td><td>94.49</td><td>50.75</td><td><strong>0.7155</strong></td><td>0.3973</td></tr>
+            <tr><th scope="row">Phantom</th><td>32.57</td><td><strong>69.98</strong></td><td>27.64</td><td>94.54</td><td>55.32</td><td>0.6704</td><td>0.2874</td></tr>
+            <tr><th scope="row">RefAlign</th><td>40.46</td><td>69.18</td><td>24.93</td><td><strong>97.44</strong></td><td><strong>57.14</strong></td><td>0.6998</td><td>0.3496</td></tr>
+            <tr><th scope="row">BindWeave</th><td><strong>51.24</strong></td><td>61.95</td><td><strong>32.98</strong></td><td>86.67</td><td>41.87</td><td>0.6928</td><td><strong>0.4054</strong></td></tr>
+          </tbody>
+          <tbody>
+            <tr><th scope="rowgroup" rowspan="5">1.3B</th><th scope="row">VACE</th><td>39.06</td><td>70.13</td><td>26.33</td><td>96.55</td><td>22.45</td><td>0.6402</td><td>0.2943</td></tr>
+            <tr><th scope="row">Phantom</th><td>32.65</td><td>68.82</td><td>24.73</td><td>94.85</td><td>42.05</td><td>0.6851</td><td>0.3139</td></tr>
+            <tr><th scope="row">RefAlign</th><td>43.09</td><td>67.53</td><td>30.27</td><td>94.83</td><td><strong>60.98</strong></td><td>0.6879</td><td>0.3467</td></tr>
+            <tr class="highlight"><th scope="row">DeSMo (image-only)</th><td>45.90</td><td><strong>73.14</strong></td><td><strong>33.87</strong></td><td>97.18</td><td>48.71</td><td><strong>0.7196</strong></td><td><strong>0.3728</strong></td></tr>
+            <tr class="highlight"><th scope="row">DeSMo + Video SFT</th><td><strong>46.22</strong></td><td>72.50</td><td>33.41</td><td><strong>97.34</strong></td><td>48.38</td><td>0.7174</td><td>0.3705</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="caption">Methods are grouped by backbone size (14B and 1.3B). Shaded rows denote the two DeSMo variants. Bold values indicate the best results within each group.</p>
+      <details>
+        <summary>Motion control scores over 100 held-out prompts</summary>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable motion scores table">
+          <table>
+            <caption>Table 1. Motion control across LoRA scales. Scores are means over 100 held-out prompts multiplied by 100.</caption>
+            <thead><tr><th scope="col">LoRA scale</th><th scope="col">MotionAmp ↑</th><th scope="col">MotionSmooth ↑</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">+1</th><td>15.53</td><td>98.71</td></tr>
+              <tr><th scope="row">+0.5</th><td>57.53</td><td>93.14</td></tr>
+              <tr><th scope="row">−0.5</th><td>79.07</td><td>91.22</td></tr>
+              <tr><th scope="row">−1</th><td>86.81</td><td>91.32</td></tr>
+              <tr><th scope="row">Original WAN</th><td>76.03</td><td>91.06</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="motion">
+          <div>
+            <h3>Motion control evaluation</h3>
+            <p>We use 100 held-out text prompts from OpenVid to evaluate the motion smoothness and amplitude controlled by the motion controller at different LoRA scales <var>M</var>.</p>
+            <div class="choice-row" role="group" aria-label="Motion scale">
+              <button type="button" data-motion="static" aria-pressed="true">+1</button>
+              <button type="button" data-motion="half-static" aria-pressed="false">+0.5</button>
+              <button type="button" data-motion="half-dynamic" aria-pressed="false">−0.5</button>
+              <button type="button" data-motion="dynamic" aria-pressed="false">−1</button>
+              <button type="button" data-motion="wan" aria-pressed="false">Original WAN</button>
+            </div>
+            <p id="motion-description" class="status" aria-live="polite">M = +1 · Static mode</p>
+          </div>
+          <video id="motion-video" src="static/desmo/motion-static.mp4" poster="static/desmo/motion-static.jpg" autoplay muted loop playsinline controls preload="none" aria-label="Motion controller result"></video>
+        </div>
+      </details>
+    </section>
+  </main>
+</body>
+</html>
