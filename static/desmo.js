@@ -1,36 +1,4 @@
 const mediaPath = "static/desmo/";
-const cases = {
-  shirt: {
-    prompt: "A T-shirt lies on a rock as a gust lifts its loose hem and pulls the fabric taut.",
-    alt: "T-shirt reference image",
-    ext: "jpg",
-  },
-  exercise: {
-    prompt: "A woman straightens up after exercise as her shoulders settle and her expression relaxes.",
-    alt: "Reference image of a woman exercising",
-    ext: "png",
-  },
-  ornament: {
-    prompt: "A shop-window ornament turns slowly on its stand until its original side faces the camera again.",
-    alt: "Shop-window ornament reference image",
-    ext: "jpg",
-  },
-  crown: {
-    prompt: "A crowned woman raises her head and turns towards the camera, her earrings swaying.",
-    alt: "Reference image of a crowned woman",
-    ext: "jpg",
-  },
-  drill: {
-    prompt: "A hand holds a blue cordless drill against a wooden board and drills into its surface. The drill is then pulled back, leaving a small hole in the wood.",
-    alt: "Blue cordless drill reference image",
-    ext: "jpg",
-  },
-  cafe: {
-    prompt: "A man sits at a rustic wooden table in a warmly lit café, sipping his coffee and casually scrolling through his phone.",
-    alt: "Reference image of a man in a café",
-    ext: "jpg",
-  },
-};
 
 function markSelection(buttons, selected) {
   for (const button of buttons) {
@@ -50,17 +18,11 @@ function playClip(video) {
 }
 
 const caseButtons = document.querySelectorAll("[data-case]");
-const prompt = document.querySelector("#comparison-prompt");
-const reference = document.querySelector("#comparison-reference");
 const comparisons = document.querySelectorAll("video[data-method]");
 for (const button of caseButtons) {
   button.addEventListener("click", () => {
     const name = button.dataset.case;
-    const example = cases[name];
     markSelection(caseButtons, button);
-    prompt.textContent = example.prompt;
-    reference.src = mediaPath + name + "-ref." + example.ext;
-    reference.alt = example.alt;
     for (const video of comparisons) {
       loadClip(video, name + "-" + video.dataset.method);
       playClip(video);

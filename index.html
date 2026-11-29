@@ -383,25 +383,36 @@
     </section>
 
     <section class="section band" id="comparison" aria-labelledby="comparison-title">
-      <div class="wrap comparison-wrap">
+      <div class="wrap">
         <h2 id="comparison-title">Comparisons</h2>
         <p class="intro">Compare subject consistency, viewpoint changes, and motion.</p>
         <div class="comparison-layout">
-          <aside class="comparison-sidebar" aria-label="Comparison example and reference">
-            <div class="choice-row" role="group" aria-label="Comparison example">
-              <button type="button" data-case="shirt" aria-pressed="true">T-shirt</button>
-              <button type="button" data-case="exercise" aria-pressed="false">Exercise</button>
-              <button type="button" data-case="ornament" aria-pressed="false">Ornament</button>
-              <button type="button" data-case="crown" aria-pressed="false">Crowned woman</button>
-              <button type="button" data-case="drill" aria-pressed="false">Drill</button>
-              <button type="button" data-case="cafe" aria-pressed="false">Man</button>
-            </div>
-            <figure class="reference">
-              <img id="comparison-reference" src="static/desmo/shirt-ref.jpg" alt="T-shirt reference image" loading="lazy">
-              <figcaption>Reference</figcaption>
-            </figure>
-            <blockquote id="comparison-prompt" class="prompt" aria-live="polite">A T-shirt lies on a rock as a gust lifts its loose hem and pulls the fabric taut.</blockquote>
-          </aside>
+          <div class="comparison-cases" role="group" aria-label="Comparison examples">
+            <button type="button" data-case="shirt" aria-pressed="true">
+              <img src="static/desmo/shirt-ref.jpg" alt="T-shirt reference image" loading="lazy">
+              <q>A T-shirt lies on a rock as a gust lifts its loose hem and pulls the fabric taut.</q>
+            </button>
+            <button type="button" data-case="exercise" aria-pressed="false">
+              <img src="static/desmo/exercise-ref.png" alt="Reference image of a woman exercising" loading="lazy">
+              <q>A woman straightens up after exercise as her shoulders settle and her expression relaxes.</q>
+            </button>
+            <button type="button" data-case="ornament" aria-pressed="false">
+              <img src="static/desmo/ornament-ref.jpg" alt="Shop-window ornament reference image" loading="lazy">
+              <q>A shop-window ornament turns slowly on its stand until its original side faces the camera again.</q>
+            </button>
+            <button type="button" data-case="crown" aria-pressed="false">
+              <img src="static/desmo/crown-ref.jpg" alt="Reference image of a crowned woman" loading="lazy">
+              <q>A crowned woman raises her head and turns towards the camera, her earrings swaying.</q>
+            </button>
+            <button type="button" data-case="drill" aria-pressed="false">
+              <img src="static/desmo/drill-ref.jpg" alt="Blue cordless drill reference image" loading="lazy">
+              <q>A hand holds a blue cordless drill against a wooden board and drills into its surface. The drill is then pulled back, leaving a small hole in the wood.</q>
+            </button>
+            <button type="button" data-case="cafe" aria-pressed="false">
+              <img src="static/desmo/cafe-ref.jpg" alt="Reference image of a man in a café" loading="lazy">
+              <q>A man sits at a rustic wooden table in a warmly lit café, sipping his coffee and casually scrolling through his phone.</q>
+            </button>
+          </div>
           <div class="comparison-grid" role="group" aria-label="Four-method video comparison">
             <figure>
               <video data-method="phantom" src="static/desmo/shirt-phantom.mp4" poster="static/desmo/shirt-phantom.jpg" autoplay muted loop playsinline controls preload="none" aria-label="Phantom result"></video>
