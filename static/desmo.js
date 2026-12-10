@@ -176,3 +176,19 @@ function updateMotionPreference() {
 }
 reducedMotion.addEventListener("change", updateMotionPreference);
 updateMotionPreference();
+
+const copyBibtex = document.querySelector(".copy-bibtex-btn");
+if (copyBibtex && navigator.clipboard) {
+  const citation = document.querySelector("#bibtex-code");
+  const status = document.querySelector("#bibtex-status");
+  copyBibtex.hidden = false;
+  copyBibtex.addEventListener("click", async () => {
+    status.textContent = "";
+    try {
+      await navigator.clipboard.writeText(citation.textContent);
+      status.textContent = "Copied";
+    } catch {
+      status.textContent = "Select the citation to copy it.";
+    }
+  });
+}
